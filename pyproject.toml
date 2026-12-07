@@ -1,0 +1,19 @@
+[project]
+name = "mcp-security"
+version = "0.1.0"
+description = "Securing MCP servers and the tools agents call through them: seven demos, each with a failing-before and passing-after test."
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["demos"]
+addopts = "--import-mode=importlib"
+
+[tool.uv]
+package = false
